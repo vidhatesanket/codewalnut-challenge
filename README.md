@@ -8,7 +8,7 @@ A local full-stack catalog-search lab: Spring Boot/MongoDB API, React/Vite/Boots
 - Node.js 20+
 - Docker with Compose (or a local MongoDB 7 instance)
 
-## Run locally
+## Run locally --
 
 1. Start MongoDB: `docker compose up -d mongo`
 2. In `api`, run `mvnw.cmd spring-boot:run` from Command Prompt (or `./mvnw.cmd spring-boot:run` from PowerShell). The project-local launcher downloads Maven 3.9.9 to your user profile on first use; a global Maven install is not required.
