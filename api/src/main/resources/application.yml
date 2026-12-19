@@ -1,0 +1,18 @@
+server:
+  port: ${SERVER_PORT:8080}
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/searchhub_catalog}
+      auto-index-creation: false
+searchhub:
+  jwt:
+    issuer: codewalnut-catalog
+    secret: ${JWT_SECRET:local-only-searchhub-secret-change-me-0123456789}
+    ttl-minutes: 30
+  seed:
+    enabled: ${SEED_ENABLED:true}
+logging:
+  level:
+    org.springframework.security: WARN
+    '[com.codewalnut.searchhub.auth.JwtAuthenticationFilter]': DEBUG
